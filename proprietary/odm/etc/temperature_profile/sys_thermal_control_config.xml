@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <sys_thermal_control_list>
-    <version>2026032401</version>
+    <version>2026061101</version>
     <filter-name>sys_thermal_control_list</filter-name>
     <featureConfigItem>
         <feature_enable_item booleanVal="true" />
@@ -182,7 +182,7 @@
                 <gear_config tempGear="9" cpu="-1" gpu="-1" brightness="3" charge="7" refreshRate="0" />
                 <gear_config tempGear="10" cpu="-1" gpu="-1" charge="7" refreshRate="0" />
                 <gear_config tempGear="11" cpu="-1" gpu="-1" restrict="0" brightness="7" charge="7" disFlashlight="1" stopCameraVideo="1"  disWifiHotSpot="3" refreshRate="0" disTorch="1" />
-                <gear_config tempGear="12" cpu="2" gpu="-1" restrict="0" brightness="8" charge="5" disFlashlight="1" stopCameraVideo="1"  disWifiHotSpot="4" fps="60" disTorch="1" />
+                <gear_config tempGear="12" cpu="2" gpu="-1" restrict="0" brightness="10" charge="5" disFlashlight="1" stopCameraVideo="1"  disWifiHotSpot="4" fps="60" disTorch="1" />
                 <gear_config tempGear="13" cpu="4" restrict="0" brightness="10" charge="3" disFlashlight="1" stopCameraVideo="1"  disWifiHotSpot="4" disTorch="1" fps="60"/>
                 <gear_config tempGear="14" cpu="6" charge="3" fps="30" />
             </com.tencent.jkchess-com.p5x.nearme.gamecenter-com.pwrd.p5x.bilibili-com.pwrd.p5x.aligames-com.netease.nshm.bilibili-com.netease.nshm-com.netease.nshm.nearme.gamecenter>
@@ -825,10 +825,11 @@
             </com.kugou.android-com.netease.cloudmusic-com.tencent.qqmusic-com.tencent.qqmusicpad>
             <com.coloros.backuprestore>
                 <gear_config tempGear="2" charge="8" modem="0" disWifiHotSpot="0" />
-                <gear_config tempGear="3" brightness="11" charge="7" modem="0" disWifiHotSpot="0" />
-                <gear_config tempGear="5" cpu="6" gpu="6" restrict="1" charge="6" modem="0" disWifiHotSpot="0" brightness="11" />
+                <gear_config tempGear="3" charge="7" modem="0" disWifiHotSpot="0" />
+                <gear_config tempGear="4" brightness="2" />
+                <gear_config tempGear="5" cpu="6" gpu="6" restrict="1" charge="6" modem="0" disWifiHotSpot="0" brightness="2" />
                 <gear_config tempGear="6" cpu="7" gpu="6" charge="6" modem="0" disWifiHotSpot="0" />
-                <gear_config tempGear="8" cpu="7" gpu="6" restrict="0" charge="5"  modem="0" disWifiHotSpot="0" brightness="11" />
+                <gear_config tempGear="8" cpu="7" gpu="6" restrict="0" charge="5"  modem="0" disWifiHotSpot="0" brightness="4" />
                 <gear_config tempGear="9" cpu="7" gpu="6" restrict="0" charge="5"  modem="0" disWifiHotSpot="0" />
                 <gear_config tempGear="10" gpu="6" restrict="0" charge="5"  modem="0" disWifiHotSpot="0" brightness="11" />
                 <gear_config tempGear="11" gpu="6" restrict="0" charge="5" modem="0" disWifiHotSpot="0" brightness="11" />
